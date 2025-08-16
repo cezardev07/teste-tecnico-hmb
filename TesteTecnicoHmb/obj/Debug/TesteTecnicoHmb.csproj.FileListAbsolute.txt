@@ -1,0 +1,10 @@
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\bin\Debug\TesteTecnicoHmb.exe.config
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\bin\Debug\TesteTecnicoHmb.exe
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\bin\Debug\TesteTecnicoHmb.pdb
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.csproj.AssemblyReference.cache
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.Properties.Resources.resources
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.csproj.GenerateResource.cache
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.csproj.CoreCompileInputs.cache
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.exe
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.pdb
+C:\Users\Danilo\source\repos\TesteTecnicoHmb\TesteTecnicoHmb\obj\Debug\TesteTecnicoHmb.MainForm.resources
